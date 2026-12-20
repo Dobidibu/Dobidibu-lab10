@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f7d9e8"/><stop offset="1" stop-color="#d9d4fa"/></linearGradient><linearGradient id="cup" x2="1" y2="1"><stop stop-color="#8d74ed"/><stop offset="1" stop-color="#4d3db0"/></linearGradient><linearGradient id="book" x2="0" y2="1"><stop stop-color="#fffdfb"/><stop offset="1" stop-color="#e8e2f5"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="16"/></filter></defs>
+<rect width="960" height="600" fill="url(#bg)"/><circle cx="780" cy="70" r="150" fill="#fff" opacity=".22"/><circle cx="120" cy="525" r="180" fill="#fff" opacity=".25"/>
+<path d="M0 435c190-70 345-30 470 22s296 95 490 18v125H0Z" fill="#efc7db" opacity=".7"/><ellipse cx="500" cy="510" rx="300" ry="45" fill="#53468d" opacity=".2" filter="url(#shadow)"/>
+<!-- books --> <g transform="translate(230 360)"><path d="M60 75h500v65H60q-18-32 0-65Z" fill="#fff7f1"/><path d="M60 75h500v12H60Z" fill="#bca9f0"/><path d="M60 146h470v67H60q-19-33 0-67Z" fill="#f3a5bd"/><path d="M60 146h470v12H60Z" fill="#fff" opacity=".65"/><path d="M78 220h420v61H78q-17-30 0-61Z" fill="#fffdfa"/><path d="M78 220h420v11H78Z" fill="#9cb8b0"/></g>
+<!-- headphones band --> <path d="M310 360V260c0-190 340-190 340 0v100" fill="none" stroke="#fff" stroke-width="55" stroke-linecap="round"/><path d="M310 360V260c0-190 340-190 340 0v100" fill="none" stroke="#b4a5e8" stroke-width="17" stroke-linecap="round"/>
+<g transform="translate(245 325) rotate(-8 70 90)"><rect width="142" height="188" rx="44" fill="url(#cup)"/><rect x="23" y="22" width="96" height="144" rx="34" fill="#302b61"/><rect x="38" y="38" width="66" height="112" rx="25" fill="#7869cf"/></g>
+<g transform="translate(575 325) rotate(8 70 90)"><rect width="142" height="188" rx="44" fill="url(#cup)"/><rect x="23" y="22" width="96" height="144" rx="34" fill="#302b61"/><rect x="38" y="38" width="66" height="112" rx="25" fill="#7869cf"/></g>
+<g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M170 220l-25-20m48-14-14-30m80-12 5-35"/><path d="M780 230l30-18m-45-38 15-27m-75-16 2-34"/></g>
+<g fill="#fff" opacity=".8"><circle cx="165" cy="335" r="7"/><circle cx="773" cy="340" r="6"/><circle cx="730" cy="470" r="5"/></g>
+</svg>

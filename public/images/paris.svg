@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9d1e8"/><stop offset="1" stop-color="#f7d8c6"/></linearGradient><linearGradient id="stone" x2="0" y2="1"><stop stop-color="#edd8ba"/><stop offset="1" stop-color="#be947d"/></linearGradient></defs>
+<rect width="960" height="600" fill="url(#sky)"/><circle cx="150" cy="120" r="58" fill="#fff3d4" opacity=".8"/>
+<path d="M0 390 100 330l90 50 120-95 120 90 125-100 110 86 110-54 185 70v223H0Z" fill="#9bb9a5" opacity=".5"/>
+<!-- Eiffel tower --> <g fill="#6b7e7b"><path d="M475 90h24l24 88-8 12 95 285h-36l-87-228-86 228h-37l94-285-8-12Z"/><path d="M458 185h59l31 20H430Z"/><path d="M426 288h125l18 22H407Z"/><path d="M382 465h220v20H382Z"/><path d="M460 100h54v12h-54Z"/></g><g stroke="#f3e7d4" stroke-width="6" opacity=".7"><path d="m475 185-48 103m72-103 59 103m-112 0 58 180m-2-180-67 180"/></g>
+<!-- street --> <path d="M0 475h960v125H0Z" fill="#d7b49b"/><path d="M460 475 300 600h370L510 475Z" fill="#a8897a" opacity=".4"/>
+<!-- cafes --> <path d="M0 300h190v175H0Z" fill="#d89d83"/><path d="M0 284h200v25H0Z" fill="#a66d61"/><g fill="#5f5554"><rect x="25" y="340" width="50" height="70" rx="18"/><rect x="110" y="340" width="50" height="70" rx="18"/></g><g fill="#dce8e7"><rect x="32" y="347" width="36" height="57" rx="12"/><rect x="117" y="347" width="36" height="57" rx="12"/></g>
+<path d="M770 280h190v195H770Z" fill="#d7a88f"/><path d="M760 266h200v24H760Z" fill="#996f61"/><g fill="#586c70"><rect x="795" y="330" width="44" height="72" rx="16"/><rect x="870" y="330" width="44" height="72" rx="16"/></g>
+<!-- trees --> <g fill="#668c74"><circle cx="235" cy="360" r="75"/><circle cx="285" cy="340" r="55"/><circle cx="730" cy="350" r="90"/></g><g fill="#8eb38c"><circle cx="220" cy="340" r="46"/><circle cx="710" cy="320" r="55"/></g>
+</svg>

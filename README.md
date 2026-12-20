@@ -32,9 +32,3 @@
 npm install
 npm run dev
 ```
-
-Для сборки проекта:
-
-```bash
-npm run build
-```
